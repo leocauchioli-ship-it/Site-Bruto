@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tributação e Aspectos Fiscais - Tokens Imobiliários | Bruto Capital</title>
+    <meta name="description"
+        content="Entenda como funciona a tributação de investimentos em tokens imobiliários: IR, ganho de capital, declaração e muito mais.">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #f4f7f6;
+        }
+
+        .pagina-tributacao {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .page-header h1 {
+            color: #1a1a1a;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+        }
+
+        .aviso-legal,
+        .cenario,
+        .faq-item {
+            background: #f8f9fa;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #007bff;
+        }
+
+        .alert {
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .alert-warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            color: #856404;
+        }
+
+        .alert-info {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            color: #0c5460;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .info-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-item strong {
+            display: block;
+            color: #007bff;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f8f9fa;
+            color: #333;
+        }
+
+        .formula {
+            background: #2d3436;
+            color: #dfe6e9;
+            padding: 1.5rem;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 1.5rem 0;
+        }
+
+        .exemplo {
+            background: #e8f4fd;
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-left: 4px solid #3498db;
+        }
+
+        .exemplo-texto {
+            width: 100%;
+            height: 100px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background: #fafafa;
+            font-family: monospace;
+            resize: none;
+            margin: 10px 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="Bruto Capital _ Solução de Crédito Imobiliário.html" class="back-link">← Voltar para Home</a>
+
+    <article class="pagina-tributacao">
+
+        <header class="page-header">
+            <h1>Tributação e Aspectos Fiscais</h1>
+            <p class="subtitle">Entenda os impostos sobre investimentos em tokens imobiliários</p>
+        </header>
+
+        <!-- Aviso Legal -->
+        <div class="aviso-legal">
+            <h2>📋 Informações Gerais</h2>
+            <p>
+                Os tokens imobiliários adquiridos através da Bruto Capital podem estar
+                sujeitos a diferentes regimes tributários, dependendo da estrutura
+                jurídica de cada oferta e da forma de retorno.
+            </p>
+            <div class="alert alert-warning">
+                <strong>⚠️ Aviso Importante:</strong><br>
+                Este material tem caráter meramente informativo e não constitui
+                consultoria fiscal ou contábil. Consulte sempre um contador ou
+                advogado tributarista para sua situação específica.
+            </div>
+        </div>
+
+        <!-- Cenários Tributários -->
+        <section class="cenarios-tributarios">
+            <h2>💰 Cenários Tributários Comuns</h2>
+
+            <!-- Cenário 1 -->
+            <div class="cenario">
+                <h3>1. Tokens com Distribuição de Resultados</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Natureza:</strong>
+                        <p>Rendimento de aplicação financeira</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Imposto:</strong>
+                        <p>Imposto de Renda Retido na Fonte (IRRF)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Responsável:</strong>
+                        <p>A plataforma ou sociedade emissora realiza a retenção</p>
+                    </div>
+                </div>
+
+                <h4>Tabela de Alíquotas (Regressiva):</h4>
+                <table class="tabela-aliquotas">
+                    <thead>
+                        <tr>
+                            <th>Prazo de Aplicação</th>
+                            <th>Alíquota de IR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Até 180 dias</td>
+                            <td>22,5%</td>
+                        </tr>
+                        <tr>
+                            <td>De 181 a 360 dias</td>
+                            <td>20%</td>
+                        </tr>
+                        <tr>
+                            <td>De 361 a 720 dias</td>
+                            <td>17,5%</td>
+                        </tr>
+                        <tr>
+                            <td>Acima de 720 dias</td>
+                            <td>15%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Cenário 2 -->
+            <div class="cenario">
+                <h3>2. Ganho de Capital na Venda de Tokens</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Natureza:</strong>
+                        <p>Ganho de capital (lucro na venda)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Alíquota:</strong>
+                        <p>15% sobre o lucro</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Isenção:</strong>
+                        <p>Vendas até R$ 35.000,00 por mês (apenas PF)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Responsável:</strong>
+                        <p>O próprio investidor via DARF</p>
+                    </div>
+                </div>
+
+                <div class="formula">
+                    <h4>Como calcular:</h4>
+                    <pre>
+  Ganho de Capital = Preço de Venda - Preço de Aquisição - Custos
+  Imposto Devido = Ganho de Capital × 15%
+          </pre>
+                </div>
+
+                <div class="exemplo">
+                    <h4>📊 Exemplo Prático:</h4>
+                    <ul>
+                        <li>Comprou tokens por: R$ 10.000,00</li>
+                        <li>Vendeu por: R$ 15.000,00</li>
+                        <li>Ganho de capital: R$ 5.000,00</li>
+                        <li><strong>Imposto devido: R$ 750,00 (15%)</strong></li>
+                        <li>Prazo: Até último dia útil do mês seguinte à venda</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Cenário 3 -->
+            <div class="cenario">
+                <h3>3. Participação em Sociedade (Distribuição de Lucros)</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Natureza:</strong>
+                        <p>Distribuição de lucros societária</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Tributação:</strong>
+                        <p>Isento (se lucros já tributados na PJ)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Observação:</strong>
+                        <p>Depende da estrutura jurídica específica de cada projeto</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Declaração de IR -->
+        <section class="declaracao-ir">
+            <h2>📊 Declaração de IR - Pessoa Física</h2>
+
+            <div class="declaracao-bens">
+                <h3>Como declarar tokens imobiliários na aba "Bens e Direitos":</h3>
+                <div class="exemplo-declaracao">
+                    <p><strong>Código:</strong> 99 - Outros Bens e Direitos</p>
+                    <p><strong>Discriminação (exemplo):</strong></p>
+                    <textarea readonly class="exemplo-texto">
+  Tokens digitais imobiliários referentes ao projeto [NOME DO PROJETO], 
+  adquiridos via Bruto Capital (CNPJ XX.XXX.XXX/XXXX-XX), representando 
+  [X]% do empreendimento [ENDEREÇO/DESCRIÇÃO].
+  Quantidade: [X] tokens.
+  CNPJ emissor: [XX.XXX.XXX/XXXX-XX]
+          </textarea>
+                    <p><strong>Valor:</strong> Custo de aquisição (preço pago)</p>
+                </div>
+            </div>
+
+            <div class="declaracao-rendimentos">
+                <h3>Se houver distribuição de resultados:</h3>
+                <ul>
+                    <li>Declarar na aba "Rendimentos Sujeitos à Tributação Exclusiva/Definitiva"</li>
+                    <li>Informar valor recebido e IR retido na fonte</li>
+                    <li>Fonte pagadora: CNPJ da sociedade/plataforma</li>
+                </ul>
+            </div>
+
+            <div class="informe-rendimentos">
+                <h4>📄 Informe de Rendimentos</h4>
+                <p>
+                    A Bruto Capital disponibiliza anualmente (até 28 de fevereiro)
+                    informe de rendimentos contendo:
+                </p>
+                <ul>
+                    <li>✅ Rendimentos recebidos no ano</li>
+                    <li>✅ Impostos retidos na fonte</li>
+                    <li>✅ Posição de tokens em 31/12</li>
+                    <li>✅ Custos de aquisição</li>
+                </ul>
+                <p>
+                    <strong>Onde encontrar:</strong>
+                    Área do investidor → Documentos → Informe de Rendimentos
+                </p>
+            </div>
+        </section>
+
+        <!-- Pessoa Jurídica -->
+        <section class="pj-tributacao">
+            <h2>🏢 Tributação para Pessoa Jurídica</h2>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Lucro Real:</strong>
+                    <p>Tributação conforme regime geral (IRPJ, CSLL, PIS/COFINS).</p>
+                </div>
+                <div class="info-item">
+                    <strong>Lucro Presumido:</strong>
+                    <p>Rendimentos financeiros tributados separadamente da atividade principal.</p>
+                </div>
+                <div class="info-item">
+                    <strong>Simples Nacional:</strong>
+                    <p>Rendimentos de aplicações financeiras seguem tabela regressiva separada.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tributação do Cashback -->
+        <section class="cashback-tributacao">
+            <h2>🎁 Tributação do Programa de Cashback</h2>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Natureza:</strong>
+                    <p>Benefício promocional / Desconto</p>
+                </div>
+                <div class="info-item">
+                    <strong>Incidência:</strong>
+                    <p>❌ NÃO há tributação no recebimento do crédito.</p>
+                </div>
+                <div class="info-item">
+                    <strong>Impacto:</strong>
+                    <p>Reduz o custo de aquisição do imóvel físico.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Tributação -->
+        <section class="faq-tributacao">
+            <h2>❓ Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <h3>1. Preciso pagar imposto apenas por comprar tokens?</h3>
+                <p>Não. A tributação ocorre apenas no rendimento ou na venda com ganho de capital.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>2. O cashback é tributado?</h3>
+                <p>Não. Ele funciona como um desconto comercial na compra do imóvel.</p>
+            </div>
+        </section>
+
+        <!-- Aviso Legal Final -->
+        <section class="aviso-legal-final">
+            <div class="alert alert-info" style="text-align: center;">
+                <h3>⚖️ Nota de Responsabilidade</h3>
+                <p>
+                    As informações aqui apresentadas têm caráter geral. A legislação tributária está sujeita a mudanças.
+                    Consulte sempre seu contador.
+                </p>
+                <p><strong>Última atualização:</strong> Janeiro de 2025</p>
+            </div>
+        </section>
+
+    </article>
+
+    <footer>
+        <p>© 2025 Bruto Capital - Transparência e Segurança Jurídica</p>
+    </footer>
+
+</body>
+
+</html>

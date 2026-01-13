@@ -1,0 +1,11 @@
+
+# Python scripts
+*.py
+__pycache__/
+
+# Documentation delivery folder (optional to exclude, but usually kept separate)
+Entrega_Documentacao/
+
+# OS files
+.DS_Store
+Thumbs.db
